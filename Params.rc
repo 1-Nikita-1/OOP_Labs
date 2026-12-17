@@ -1,0 +1,27 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDD_PARAMS DIALOGEX 0, 0, 238, 151
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметри побудови"
+FONT 9, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Кількість точок (nPoint):", -1, 8, 10, 116, 12
+    EDITTEXT        IDC_NPOINT, 133, 8, 96, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Мінімальне значення X:", -1, 8, 32, 116, 12
+    EDITTEXT        IDC_XMIN, 133, 30, 96, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Максимальне значення X:", -1, 8, 54, 116, 12
+    EDITTEXT        IDC_XMAX, 133, 52, 96, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Мінімальне значення Y:", -1, 8, 76, 116, 12
+    EDITTEXT        IDC_YMIN, 133, 74, 96, 14, ES_AUTOHSCROLL
+
+    LTEXT           "Максимальне значення Y:", -1, 8, 98, 116, 12
+    EDITTEXT        IDC_YMAX, 133, 96, 96, 14, ES_AUTOHSCROLL
+
+    DEFPUSHBUTTON   "Виконати", IDOK, 119, 125, 53, 16
+    PUSHBUTTON      "Скасувати", IDCANCEL, 177, 125, 53, 16
+END
