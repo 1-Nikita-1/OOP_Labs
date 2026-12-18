@@ -132,7 +132,7 @@ int WINAPI WinMain(
     wc.hInstance = hInstance;
     wc.lpszClassName = CLASS_NAME;
 
-    wc.hCursor = LoadCursorA(
+    wc.hCursor = LoadCursorW(
         nullptr,
         IDC_ARROW
     );

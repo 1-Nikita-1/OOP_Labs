@@ -201,7 +201,7 @@ void ShowNumberDialog(
     wc.lpfnWndProc = NumberDialogProc;
     wc.hInstance = GetModuleHandleW(nullptr);
     wc.lpszClassName = CLASS_NAME;
-    wc.hCursor = LoadCursorA(
+    wc.hCursor = LoadCursorW(
         nullptr,
         IDC_ARROW
     );
