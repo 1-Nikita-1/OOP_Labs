@@ -101,7 +101,7 @@ void ShowTextDialog(HWND hParent, HWND hResult)
     wc.lpfnWndProc = TextDialogProc;
     wc.hInstance = GetModuleHandleW(nullptr);
     wc.lpszClassName = CLASS_NAME;
-    wc.hCursor = LoadCursorW(nullptr, IDC_ARROW);
+    wc.hCursor = LoadCursorW(nullptr, MAKEINTRESOURCEW(32512));
     wc.hbrBackground = reinterpret_cast<HBRUSH>(
         COLOR_BTNFACE + 1
     );

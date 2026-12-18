@@ -132,10 +132,7 @@ int WINAPI WinMain(
     wc.hInstance = hInstance;
     wc.lpszClassName = CLASS_NAME;
 
-    wc.hCursor = LoadCursorW(
-        nullptr,
-        IDC_ARROW
-    );
+    wc.hCursor = LoadCursorW(nullptr, MAKEINTRESOURCEW(32512));
 
 
     // Реєстрація класу головного вікна
